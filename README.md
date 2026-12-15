@@ -6,7 +6,7 @@
   <br />
 
   <a href="https://ssw6421.github.io/sithum-vitharana-portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=57CFC2&center=true&vCenter=true&width=720&lines=Final-Year+EEE+Undergraduate+%40+University+of+Peradeniya+(GPA+3.65);Top+5+Finalist+%E2%80%94+Singapore+AUV+Challenge+(SAUVC+2025);1st+Runner-Up+%E2%80%94+UPAA+USA+Innovation+Competition+2026+(FloodLink);Embedded+Systems+%C2%B7+Custom+PCBs+%C2%B7+Biosignal+DSP+%C2%B7+Enclosures" alt="Animated profile highlights" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=57CFC2&center=true&vCenter=true&width=760&lines=Final-Year+EEE+Undergraduate+%40+University+of+Peradeniya+(GPA+3.65);VLSI+Design+%C2%B7+FPGA+%26+Digital+Design+%C2%B7+Embedded+Systems+%C2%B7+Robotics;Joint+5th+%40+SAUVC+2025+%C2%B7+2nd+Place+%40+UPAA-USA+Idea+to+Invention" alt="Animated profile highlights" />
   </a>
 
   <p>
@@ -32,13 +32,21 @@
   <img src="./assets/signal-divider.svg" width="100%" alt="" />
 </p>
 
-### About & Academic Snapshot
+### About & Academic Focus
 
-- **Degree:** Final-Year **B.Sc. Eng. (Hons.) in Electrical & Electronic Engineering**, University of Peradeniya (`2023 – 2027` · **GPA: 3.65 / 4.00**)
-- **Secondary:** Ananda College, Colombo 10 — G.C.E. A/L Physical Science (`3As · Z-score: 2.0306`)
-- **Awards:** **1st Runner-Up** at UPAA USA Innovation Competition 2026 (*FloodLink*), **Top 5 Finalist** at SAUVC 2025 (*Team Yathra AUV*), **1st Runner-Up** at SLIoT Challenge 2022 (*Smart Solar Inverter*), **ILS Surf Bronze Medalist**
-- **Leadership & Outreach:** **Secretary** — Electrical & Electronic Engineering Society (EEES UOP), ExCo Member — Old Anandian Engineers' Guild, National Coordinator — Sasnaka Sansada, Student Member — **IEEE** & **IESL**
-- **Languages:** Sinhala (Native), English (Professional), Mandarin Chinese & Japanese (Basic)
+Final-year **B.Sc. Eng. (Hons.) in Electrical and Electronic Engineering** undergraduate at the **University of Peradeniya** (`2023–2027` · **GPA: 3.65 / 4.00**) with interests in **electronics, FPGA & digital design, VLSI, and robotics**. My engineering work spans circuit design, embedded firmware, RTL implementation, and hardware prototyping.
+
+#### Final-Year Study Areas
+
+<p>
+  <img src="https://img.shields.io/badge/VLSI_Design-0F1E20?style=for-the-badge&logo=xilinx&logoColor=57CFC2" alt="VLSI Design" />
+  <img src="https://img.shields.io/badge/Machine_Intelligence_%26_Smart_Systems-0F1E20?style=for-the-badge&logo=tensorflow&logoColor=57CFC2" alt="Machine Intelligence and Smart Systems" />
+  <img src="https://img.shields.io/badge/Advanced_Signal_Processing-0F1E20?style=for-the-badge&logo=waves&logoColor=57CFC2" alt="Advanced Signal Processing" />
+  <img src="https://img.shields.io/badge/Advanced_Embedded_Systems-0F1E20?style=for-the-badge&logo=espressif&logoColor=57CFC2" alt="Advanced Embedded Systems" />
+</p>
+
+- **Awards:** **Second Place** — Idea to Invention 2025 (UPAA–USA Innovation Award, *FloodLink*) · **Joint Fifth Place** — SAUVC 2025 (*Team Yathra*) · **First Runner-Up** — SLIoT Challenge 2022 Open Category (*Smart Solar Inverter*)
+- **Leadership & Memberships:** **Secretary** — Electrical & Electronic Engineering Society (EEES), University of Peradeniya · Organising Committee — PeraBots 2025 · **IEEE** & **IESL** Student Member
 
 ---
 
@@ -54,28 +62,29 @@
 
 | Domain | Hardware, Software & Fabrication Stack |
 | :--- | :--- |
-| **Embedded & FPGA** | `STM32`, `ESP32-C3`, `ATmega328P` (Bare-Metal AVR Assembly & C), `PIC`, `Verilog HDL`, `Xilinx Vivado` (Basys 3), `Microchip Studio` |
-| **PCB & Simulation** | `KiCad`, `Altium Designer`, `EasyEDA`, `QUCS`, `Proteus`, `SPICE` |
-| **CAD & Enclosures** | `Autodesk Fusion 360`, `Onshape`, `AutoCAD`, Laser-Cut & Heat-Formed Acrylic, FDM 3D Printing ([View 7-Build Gallery →](https://ssw6421.github.io/sithum-vitharana-portfolio/skills/enclosure-design/index.html)) |
-| **Signals & Autonomy** | Surface EMG (`sEMG`) Analog Front-End, Feature Extraction & ML Gesture Control, Computer Vision, LoRa IoT & Telemetry |
+| **FPGA & Digital Design** | `Verilog`, `Vivado`, `Basys 3`, RTL Simulation & Timing Closure |
+| **Embedded Systems** | `ESP32-C3`, `ATmega328P`, Bare-Metal AVR Assembly, Sensor Interfacing, `Microchip Studio` |
+| **Electronics & Simulation** | Schematic Capture, PCB Layout, `KiCad`, `Altium Designer`, `EasyEDA`, `QUCS`, `Proteus` |
+| **Programming & Signals** | `C`, `C++`, `Python`, `MATLAB` · Biosignal Conditioning (`sEMG`), MFCC/GMM, LoRa Telemetry |
+| **CAD & Prototyping** | `Fusion 360`, `Onshape`, `AutoCAD`, PCB Fabrication & Soldering, Laser Cutting & Engraving, 3D Printing ([7-Build Gallery →](https://ssw6421.github.io/sithum-vitharana-portfolio/skills/enclosure-design/index.html)) |
 
 ---
 
-### Featured Repositories & Hardware Case Studies
+### Featured Projects & Hardware Case Studies
 
 | Project | Highlights & Engineering Focus | Links |
 | :--- | :--- | :--- |
-| **Team Yathra AUV (LK01)** | Locally sourced PVC frame, custom mechanical layout & gripper arm (**Joint 5th, SAUVC 2025**) | [Repo](https://github.com/SSW6421/sauvc-auv-team-yathra) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/team-yathra-auv/index.html) |
-| **BottleMate V2.0** | ESP32-C3 smart hydration base, KiCad PCB, HX711, OLED, Fusion 360 curved acrylic housing & Android app | [Repo](https://github.com/SSW6421/bottlemate-v2) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/bottlemate-v2/index.html) |
-| **NODE 1 Smart Socket** | Connected smart outlet, cutout 2-layer PCB, power-cut detection & web telemetry (Nodamic) | [Repo](https://github.com/SSW6421/NODE-1-Smart-Power-Socket) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/node-1/index.html) |
-| **FloodLink** | Solar-powered LoRa & ML real-time flood monitoring & early-warning system (**1st Runner-Up, UPAA USA 2026**) | [Repo](https://github.com/SSW6421/floodlink-iot-monitoring) |
-| **sEMG Prosthetic Hand** | Multi-channel biosignal acquisition, analog front-end enclosure & ML gesture classification (*FYP*) | [Research Portfolio](https://sites.google.com/view/sithumvitharana-fyp/) |
-| **Basys 3 VGA Arcade** | Hardware-rendered Pong & 40-brick arcade game in Verilog HDL (`640×480` RGB444 VGA) | [Repo](https://github.com/SSW6421/basys3-vga-arcade) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/fpga-vga-arcade/index.html) |
-| **Bottle Mate V1.0** | Adaptive hydration monitor in bare-metal ATmega328P Assembly with custom ring PCB | [Repo](https://github.com/SSW6421/bottlemate-v1) |
+| **Sobel Edge Detection (FPGA)** | Pipelined Sobel filter in Verilog using line buffers & `3 × 3` pixel window; Vivado simulation & split-screen `640 × 480 @ ~60 Hz` VGA output on Basys 3 | [Repo](https://github.com/SSW6421/sobel-filter-verilog) |
+| **VGA Rendering & Game Logic** | Verilog VGA timing, rendering & game logic on Basys 3 (`846 LUTs`, `+0.546 ns` setup slack at `100 MHz` in Vivado) | [Repo](https://github.com/SSW6421/basys3-vga-arcade) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/fpga-vga-arcade/index.html) |
+| **BottleMate V2 & V1** | Weight-based hydration monitor with HX711 load-cell interface; custom 2-layer ESP32-C3 PCB (V2), bare-metal ATmega328P AVR assembly (V1), and curved acrylic housing | [V2 Repo](https://github.com/SSW6421/bottlemate-v2) · [V1 Repo](https://github.com/SSW6421/bottlemate-v1) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/bottlemate-v2/index.html) |
+| **NODE 1 · Smart Power Socket** | ESP32-C3 smart socket schematic & 2-layer PCB, relay & battery-backup circuitry; demonstrated at EngEx 2025 | [Repo](https://github.com/SSW6421/NODE-1-Smart-Power-Socket) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/node-1/index.html) |
+| **Team Yathra · AUV (LK01)** | Mechanical layout, robotic gripper mechanism, custom mounts & vehicle integration (**Joint 5th, SAUVC 2025**) | [Repo](https://github.com/SSW6421/sauvc-auv-team-yathra) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/team-yathra-auv/index.html) |
+| **sEMG Prosthetic Hand** | Final-year research on surface EMG biosignal acquisition, analog front-end conditioning, enclosure packaging & feature extraction | [Research Portfolio](https://sites.google.com/view/sithumvitharana-fyp/) |
+| **FloodLink** | Water-level sensing & LoRa telemetry prototype for remote flood monitoring and early warning (**2nd Place, UPAA–USA Idea to Invention**) | [Repo](https://github.com/SSW6421/floodlink-iot-monitoring) |
+| **BJT Differential Amplifier** | Long-tail pair (`SSM2212`) simulated in QUCS (`18.7 dB` midband differential gain) with 2-layer KiCad PCB | [Repo](https://github.com/SSW6421/bjt-long-tail-pair) |
+| **Smart Voice Attendance** | Speaker identification using MFCC features & Gaussian Mixture Models tested across English, Sinhala & Tamil | — |
+| **RPM Induction Sensor** | Non-contact electromagnetic speed sensor calibrated against a lathe across 20 operating points (`10–3500 RPM`) | [Repo](https://github.com/SSW6421/RPM-Sensor) |
 | **Quiz Buzzer System** | Three-team hardware first-press lockout competition buzzer for FinLit Expo 2026 | [Repo](https://github.com/SSW6421/finlit-quiz-buzzer-system) |
-| **BJT Long-Tail Pair** | SSM2212 differential amplifier design, QUCS simulation & 2-layer KiCad PCB (`EE403`) | [Repo](https://github.com/SSW6421/bjt-long-tail-pair) |
-| **Sobel Filter (Verilog)** | Behavioural & real-time FPGA VGA Sobel edge detection pipeline | [Repo](https://github.com/SSW6421/sobel-filter-verilog) |
-| **RPM Induction Sensor** | Non-contact 8-coil / 16-magnet electromagnetic speed sensor (`10–3500 RPM`, `±5.19 RPM`) | [Repo](https://github.com/SSW6421/RPM-Sensor) |
 
 <p align="center">
   <img src="./assets/signal-divider.svg" width="100%" alt="" />
