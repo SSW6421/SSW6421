@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Sithum Vitharana — Electrical &amp; Electronic Engineering Undergraduate">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1315" />
+      <stop offset="55%" stop-color="#111719" />
+      <stop offset="100%" stop-color="#142426" />
+    </linearGradient>
+    <linearGradient id="tealLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087C72" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#57CFC2" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.25" />
+    </linearGradient>
+    <radialGradient id="glowSpot" cx="84%" cy="24%" r="48%">
+      <stop offset="0%" stop-color="#57CFC2" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#57CFC2" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="pcbGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#57CFC2" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="260" rx="16" fill="url(#pcbGrid)" />
+  <rect width="1200" height="260" rx="16" fill="url(#glowSpot)" />
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#2C393D" stroke-width="1.5" />
+
+  <!-- Subtle Animated PCB Traces (Right Side) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 760 44 L 845 44 L 872 71 L 1010 71 L 1042 39 L 1148 39" stroke="#2C393D" stroke-width="1.6" />
+    <path d="M 760 44 L 845 44 L 872 71 L 1010 71 L 1042 39 L 1148 39" stroke="#57CFC2" stroke-width="1.8" stroke-dasharray="48 380">
+      <animate attributeName="stroke-dashoffset" from="428" to="0" dur="4.2s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 810 118 L 912 118 L 946 152 L 1120 152" stroke="#2C393D" stroke-width="1.5" />
+    <path d="M 810 118 L 912 118 L 946 152 L 1120 152" stroke="#2DD4BF" stroke-width="1.7" stroke-dasharray="36 320">
+      <animate attributeName="stroke-dashoffset" from="0" to="356" dur="5.1s" repeatCount="indefinite" />
+    </path>
+
+    <path d="M 860 198 L 964 198 L 992 170 L 1152 170" stroke="#2C393D" stroke-width="1.4" />
+    <path d="M 860 198 L 964 198 L 992 170 L 1152 170" stroke="#57CFC2" stroke-width="1.6" stroke-dasharray="28 310">
+      <animate attributeName="stroke-dashoffset" from="338" to="0" dur="4.8s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Pulsing Hardware Pads / Nodes -->
+  <g fill="#57CFC2">
+    <circle cx="872" cy="71" r="3.5" opacity="0.75">
+      <animate attributeName="r" values="3;5;3" dur="2.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1010" cy="71" r="3.2" opacity="0.65" />
+    <circle cx="946" cy="152" r="3.5" opacity="0.75">
+      <animate attributeName="r" values="3;4.8;3" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1120" cy="152" r="3.2" opacity="0.6" />
+    <circle cx="992" cy="170" r="3" opacity="0.7" />
+  </g>
+
+  <!-- Live Oscilloscope / sEMG Wave Motif -->
+  <path d="M 790 226 L 860 226 L 872 214 L 884 236 L 896 198 L 908 242 L 920 218 L 932 226 L 1148 226" fill="none" stroke="url(#tealLine)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="420" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" values="420;0;0" keyTimes="0;0.55;1" dur="4.6s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Left Content: Kicker, Name, Subtitle & Live Status Pill -->
+  <text x="56" y="54" fill="#57CFC2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2">
+    ELECTRICAL &amp; ELECTRONIC ENGINEERING // UOP
+  </text>
+
+  <text x="56" y="114" fill="#EFF4F3" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">
+    Sithum Vitharana.
+  </text>
+
+  <rect x="56" y="130" width="64" height="4" rx="2" fill="#57CFC2" />
+
+  <text x="56" y="166" fill="#B2BFC2" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="500">
+    Embedded Systems · Robotics &amp; AUVs · Custom PCBs · Biosignal DSP · Enclosures
+  </text>
+
+  <!-- Animated Availability Pill -->
+  <g transform="translate(56, 190)">
+    <rect width="470" height="34" rx="17" fill="#172426" stroke="#2E5451" stroke-width="1" />
+    <circle cx="20" cy="17" r="4.5" fill="#2DD4BF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="34" y="21.5" fill="#D4E8E5" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
+      Open for International Internships &amp; Research Collaborations
+    </text>
+  </g>
+</svg>
