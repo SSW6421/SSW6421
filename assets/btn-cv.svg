@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 44" width="138" height="44" role="img" aria-label="Resume CV">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#172326" />
+      <stop offset="100%" stop-color="#10181A" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087C72" />
+      <stop offset="50%" stop-color="#57CFC2" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="136.5" height="42.5" rx="9" fill="url(#bg)" stroke="#293C40" stroke-width="1.2" />
+  <line x1="10" y1="1.5" x2="128" y2="1.5" stroke="#57CFC2" stroke-opacity="0.14" stroke-width="1" />
+  <rect x="12" y="40" width="114" height="2.5" rx="1.25" fill="url(#accent)" />
+  <g transform="translate(17, 13)" fill="none" stroke="#57CFC2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 2H10.5L14.5 6V14.5A1.5 1.5 0 0 1 13 16H4A1.5 1.5 0 0 1 2.5 14.5V3.5A1.5 1.5 0 0 1 4 2Z" />
+    <path d="M10.5 2V6H14.5" />
+    <line x1="5.5" y1="9.5" x2="11.5" y2="9.5" />
+    <line x1="5.5" y1="12.5" x2="9.5" y2="12.5" />
+  </g>
+  <text x="43" y="25.5" fill="#EFF4F3" font-family="'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6">CV · PDF</text>
+</svg>

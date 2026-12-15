@@ -11,19 +11,22 @@
 
   <p>
     <a href="https://ssw6421.github.io/sithum-vitharana-portfolio/">
-      <img src="https://img.shields.io/badge/Portfolio-Live%20Site-087C72?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio Live Site" />
-    </a>
-    <a href="https://ssw6421.github.io/sithum-vitharana-portfolio/skills/enclosure-design/index.html">
-      <img src="https://img.shields.io/badge/Enclosure%20Showcase-7%20Builds-172725?style=for-the-badge&logo=autodesk&logoColor=57CFC2" alt="Enclosure Design Showcase" />
-    </a>
-    <a href="https://cre8den.nodamic.com/">
-      <img src="https://img.shields.io/badge/CRE8DEN-Laser%20Cutting-1B2326?style=for-the-badge&logo=lasers&logoColor=57CFC2" alt="CRE8DEN" />
-    </a>
+      <img src="./assets/btn-portfolio.svg" height="42" alt="Portfolio" />
+    </a>&nbsp;
+    <a href="https://ssw6421.github.io/sithum-vitharana-portfolio/#projects">
+      <img src="./assets/btn-projects.svg" height="42" alt="Projects" />
+    </a>&nbsp;
+    <a href="https://ssw6421.github.io/sithum-vitharana-portfolio/assets/cv/Sithum_Vitharana_CV.pdf">
+      <img src="./assets/btn-cv.svg" height="42" alt="CV PDF" />
+    </a>&nbsp;
     <a href="https://www.linkedin.com/in/sithum-vitharana">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
+      <img src="./assets/btn-linkedin.svg" height="42" alt="LinkedIn" />
+    </a>&nbsp;
     <a href="mailto:ssw6421@gmail.com">
-      <img src="https://img.shields.io/badge/Email-ssw6421%40gmail.com-1B2326?style=for-the-badge&logo=gmail&logoColor=57CFC2" alt="Email" />
+      <img src="./assets/btn-email.svg" height="42" alt="Email" />
+    </a>&nbsp;
+    <a href="mailto:e21420@eng.pdn.ac.lk">
+      <img src="./assets/btn-unimail.svg" height="42" alt="University Mail" />
     </a>
   </p>
 </div>
