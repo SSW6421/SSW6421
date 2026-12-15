@@ -6,7 +6,7 @@
   <br />
 
   <a href="https://ssw6421.github.io/sithum-vitharana-portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=57CFC2&center=true&vCenter=true&width=720&lines=Final-Year+EEE+Undergraduate+%40+University+of+Peradeniya+(GPA+3.58);Top+5+Finalist+%E2%80%94+Singapore+AUV+Challenge+(SAUVC+2025);1st+Runner-Up+%E2%80%94+UPAA+USA+Innovation+Competition+2026+(FloodLink);Embedded+Systems+%C2%B7+Custom+PCBs+%C2%B7+Biosignal+DSP+%C2%B7+Enclosures" alt="Animated profile highlights" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=57CFC2&center=true&vCenter=true&width=720&lines=Final-Year+EEE+Undergraduate+%40+University+of+Peradeniya+(GPA+3.65);Top+5+Finalist+%E2%80%94+Singapore+AUV+Challenge+(SAUVC+2025);1st+Runner-Up+%E2%80%94+UPAA+USA+Innovation+Competition+2026+(FloodLink);Embedded+Systems+%C2%B7+Custom+PCBs+%C2%B7+Biosignal+DSP+%C2%B7+Enclosures" alt="Animated profile highlights" />
   </a>
 
   <p>
@@ -34,7 +34,7 @@
 
 ### About & Academic Snapshot
 
-- **Degree:** Final-Year **B.Sc. Eng. (Hons.) in Electrical & Electronic Engineering**, University of Peradeniya (`2023 – 2027` · **GPA: 3.58 / 4.00**)
+- **Degree:** Final-Year **B.Sc. Eng. (Hons.) in Electrical & Electronic Engineering**, University of Peradeniya (`2023 – 2027` · **GPA: 3.65 / 4.00**)
 - **Secondary:** Ananda College, Colombo 10 — G.C.E. A/L Physical Science (`3As · Z-score: 2.0306`)
 - **Awards:** **1st Runner-Up** at UPAA USA Innovation Competition 2026 (*FloodLink*), **Top 5 Finalist** at SAUVC 2025 (*Team Yathra AUV*), **1st Runner-Up** at SLIoT Challenge 2022 (*Smart Solar Inverter*), **ILS Surf Bronze Medalist**
 - **Leadership & Outreach:** **Secretary** — Electrical & Electronic Engineering Society (EEES UOP), ExCo Member — Old Anandian Engineers' Guild, National Coordinator — Sasnaka Sansada, Student Member — **IEEE** & **IESL**
