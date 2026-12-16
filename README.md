@@ -6,7 +6,7 @@
   <br />
 
   <a href="https://ssw6421.github.io/sithum-vitharana-portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=57CFC2&center=true&vCenter=true&width=760&lines=Final-Year+EEE+Undergraduate+%40+University+of+Peradeniya+(GPA+3.65);VLSI+Design+%C2%B7+FPGA+%26+Digital+Design+%C2%B7+Embedded+Systems+%C2%B7+Robotics;Joint+5th+%40+SAUVC+2025+%C2%B7+2nd+Place+%40+UPAA-USA+Idea+to+Invention" alt="Animated profile highlights" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1100&color=57CFC2&center=true&vCenter=true&width=760&lines=Final-Year+EEE+Undergraduate+%40+University+of+Peradeniya;VLSI+Design+%C2%B7+FPGA+%26+Digital+Design+%C2%B7+Embedded+Systems+%C2%B7+Robotics;Joint+5th+%40+SAUVC+2025+%C2%B7+2nd+Place+%40+UPAA-USA+Idea+to+Invention" alt="Animated profile highlights" />
   </a>
 
   <p>
@@ -37,7 +37,7 @@
 
 ### About & Academic Focus
 
-Final-year **B.Sc. Eng. (Hons.) in Electrical and Electronic Engineering** undergraduate at the **University of Peradeniya** (`2023–2027` · **GPA: 3.65 / 4.00**) with interests in **electronics, FPGA & digital design, VLSI, and robotics**. My engineering work spans circuit design, embedded firmware, RTL implementation, and hardware prototyping.
+Final-year **B.Sc. Eng. (Hons.) in Electrical and Electronic Engineering** undergraduate at the **University of Peradeniya** (`2023–2027`) with interests in **electronics, FPGA & digital design, VLSI, and robotics**. My engineering work spans circuit design, embedded firmware, RTL implementation, and hardware prototyping.
 
 #### Final-Year Study Areas
 
