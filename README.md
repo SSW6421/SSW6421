@@ -49,7 +49,7 @@ Final-year **B.Sc. Eng. (Hons.) in Electrical and Electronic Engineering** under
 </p>
 
 - **Awards:** **Second Place** — Idea to Invention 2025 (UPAA–USA Innovation Award, *FloodLink*) · **Joint Fifth Place** — SAUVC 2025 (*Team Yathra*) · **First Runner-Up** — SLIoT Challenge 2022 Open Category (*Smart Solar Inverter*)
-- **Leadership & Memberships:** **Secretary** — Electrical & Electronic Engineering Society (EEES), University of Peradeniya · Organising Committee — PeraBots 2025 · **IEEE** & **IESL** Student Member
+- **Leadership & Memberships:** **Secretary** — Electrical & Electronic Engineering Society (EEES), University of Peradeniya · Organising Committee — PeraBots 2025 & 2026 · **IEEE** & **IESL** Student Member
 
 ---
 
@@ -65,7 +65,7 @@ Final-year **B.Sc. Eng. (Hons.) in Electrical and Electronic Engineering** under
 
 | Domain | Hardware, Software & Fabrication Stack |
 | :--- | :--- |
-| **FPGA & Digital Design** | `Verilog`, `Vivado`, `Basys 3`, RTL Simulation & Timing Closure |
+| **FPGA & Digital Design** | `Verilog`, `Vivado`, `Basys 3`, `Altera DE2-115 (Cyclone IV E)`, `Quartus II`, `Qsys`, `Nios II`, RTL Simulation & Timing Closure |
 | **Embedded Systems** | `ESP32-C3`, `ATmega328P`, Bare-Metal AVR Assembly, Sensor Interfacing, `Microchip Studio` |
 | **Electronics & Simulation** | Schematic Capture, PCB Layout, `KiCad`, `Altium Designer`, `EasyEDA`, `QUCS`, `Proteus` |
 | **Programming & Signals** | `C`, `C++`, `Python`, `MATLAB` · Biosignal Conditioning (`sEMG`), MFCC/GMM, LoRa Telemetry |
@@ -79,6 +79,7 @@ Final-year **B.Sc. Eng. (Hons.) in Electrical and Electronic Engineering** under
 | :--- | :--- | :--- |
 | **Sobel Edge Detection (FPGA)** | Pipelined Sobel filter in Verilog using line buffers & `3 × 3` pixel window; Vivado simulation & split-screen `640 × 480 @ ~60 Hz` VGA output on Basys 3 | [Repo](https://github.com/SSW6421/sobel-filter-verilog) |
 | **VGA Rendering & Game Logic** | Verilog VGA timing, rendering & game logic on Basys 3 (`846 LUTs`, `+0.546 ns` setup slack at `100 MHz` in Vivado) | [Repo](https://github.com/SSW6421/basys3-vga-arcade) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/fpga-vga-arcade/index.html) |
+| **FPGA SoC — Nios II & JPEG Encoder** | Nios II/s SoC on Altera DE2-115 (Quartus II, Qsys, 256 KB on-chip RAM) — **Part 1 LED counter complete**, Part 2 JPEG encoder with SDRAM ongoing | [Repo](https://github.com/SSW6421/de2-115-nios2-soc-design) |
 | **BottleMate V2 & V1** | Weight-based hydration monitor with HX711 load-cell interface; custom 2-layer ESP32-C3 PCB (V2), bare-metal ATmega328P AVR assembly (V1), and curved acrylic housing | [V2 Repo](https://github.com/SSW6421/bottlemate-v2) · [V1 Repo](https://github.com/SSW6421/bottlemate-v1) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/bottlemate-v2/index.html) |
 | **NODE 1 · Smart Power Socket** | ESP32-C3 smart socket schematic & 2-layer PCB, relay & battery-backup circuitry; demonstrated at EngEx 2025 | [Repo](https://github.com/SSW6421/NODE-1-Smart-Power-Socket) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/node-1/index.html) |
 | **Team Yathra · AUV (LK01)** | Mechanical layout, robotic gripper mechanism, custom mounts & vehicle integration (**Joint 5th, SAUVC 2025**) | [Repo](https://github.com/SSW6421/sauvc-auv-team-yathra) · [Case Study](https://ssw6421.github.io/sithum-vitharana-portfolio/projects/team-yathra-auv/index.html) |
